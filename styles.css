@@ -1,3 +1,29 @@
+/* Site-wide Eurovision palette */
+:root {
+  --bs-primary: #814569;
+  --bs-primary-rgb: 129, 69, 105;
+  --bs-link-color: #814569;
+  --bs-link-hover-color: #7f73a7;
+  --bs-body-color: #302735;
+  --bs-body-bg: #fcfafc;
+  --bs-heading-color: #302735;
+  --bs-border-color: #ddd3e5;
+  --euro-burgundy: #814569;
+  --euro-lilac: #7f73a7;
+  --euro-olive: #72733b;
+  --euro-ink: #302735;
+  --euro-cream: #f8f4fa;
+  --euro-border: #ddd3e5;
+}
+
+body { background: var(--bs-body-bg); }
+a { color: var(--euro-burgundy); }
+a:hover { color: var(--euro-lilac); }
+.navbar { border-bottom: 1px solid var(--euro-border); }
+.navbar-brand, .navbar-nav .nav-link { color: var(--euro-ink); }
+.navbar-nav .nav-link:hover, .navbar-nav .nav-link.active { color: var(--euro-burgundy); }
+h1, h2, h3, h4, h5, h6 { color: var(--bs-heading-color); }
+
 /* Shared Eurovision infographic */
 .euro-verdict .tag { background: transparent; padding-inline: 0; }
 
@@ -11,27 +37,135 @@
 .euro-infographic,
 .euro-infographic .euro-rank,
 .euro-infographic .euro-verdict,
-.euro-infographic .euro-video { color: #15120f !important; }
-.euro-infographic .euro-video { background: #ffd8c6; }
-.euro-infographic .euro-video:hover { color: #15120f !important; background: #ffbf47; }
-.euro-infographic .euro-verdict { background: #fff7ef; border-top: 1px solid #eaded4; }
-.euro-infographic .euro-verdict em { color: #15120f; }
+.euro-infographic .euro-video { color: #302735 !important; }
+.euro-infographic .euro-video { background: #ddd3e5; }
+.euro-infographic .euro-video:hover { color: #302735 !important; background: #a9aa6a; }
+.euro-infographic .euro-verdict { background: #f8f4fa; border-top: 1px solid #ddd3e5; }
+.euro-infographic .euro-verdict em { color: #302735; }
 .euro-photo { display: block; margin-inline: auto; object-position: center; }
 .euro-visual .embla__slide img { display: block; margin-inline: auto; object-position: center; }
 
-.euro-visual { min-width: 0; background: #15120f; }
+.euro-visual { min-width: 0; background: #302735; }
 .euro-visual > p { height: 100%; margin: 0; }
 .euro-visual .carousel, .euro-visual .embla, .euro-visual .embla__viewport { height: 100%; }
 .euro-visual .embla__slide { display: flex; align-items: center; justify-content: center; }
 .euro-visual .embla__slide img { width: 100%; height: 510px; margin: 0; object-fit: contain; }
 .euro-visual .embla__button { z-index: 2; }
 
+/* YouTube playlist preview */
+.playlist-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.playlist-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem;
+  background: #f8f4fa;
+  border: 1px solid #ddd3e5;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgb(21 18 15 / 6%);
+}
+
+.playlist-kicker {
+  color: #814569;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.playlist-card .playlist-title {
+  margin: 0.2rem 0 0.35rem;
+  padding: 0;
+  border: 0;
+  color: #302735;
+  font-size: 1.15rem;
+}
+
+.playlist-card p {
+  flex: 1;
+  margin-bottom: 0.85rem;
+  font-size: 0.85rem;
+}
+
+.playlist-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 0.8rem;
+  color: #fff !important;
+  background: #302735;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.playlist-button::before {
+  content: "▶";
+  font-size: 0.7rem;
+}
+
+.playlist-button:hover {
+  background: #814569;
+  transform: translateY(-2px);
+}
+
+.playlist-button:focus-visible {
+  outline: 3px solid #814569;
+  outline-offset: 3px;
+}
+
+@media (max-width: 767.98px) {
+  .playlist-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* Photo gallery */
 .gallery-filters {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.5rem;
+  gap: 0.6rem;
   margin: 1rem 0 1.5rem;
+}
+
+.gallery-filters .btn {
+  padding: 0.5rem 1rem;
+  color: var(--euro-burgundy);
+  background: #fff;
+  border: 1px solid #b9a8c7;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgb(48 39 53 / 8%);
+  font-weight: 600;
+  transition: color 0.2s, background 0.2s, border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+}
+
+.gallery-filters .btn:hover {
+  color: #fff;
+  background: var(--euro-lilac);
+  border-color: var(--euro-lilac);
+  box-shadow: 0 4px 10px rgb(127 115 167 / 22%);
+  transform: translateY(-1px);
+}
+
+.gallery-filters .btn.active,
+.gallery-filters .btn:active {
+  color: #fff;
+  background: var(--euro-burgundy);
+  border-color: var(--euro-burgundy);
+  box-shadow: 0 3px 8px rgb(129 69 105 / 20%);
+}
+
+.gallery-filters .btn:focus-visible {
+  outline: 3px solid rgb(114 115 59 / 40%);
+  outline-offset: 2px;
 }
 
 .quarto-grid-item {
@@ -89,16 +223,16 @@
     transform: none;
   }
 }
-  --ink: #15120f;
-  --orange: #f45b24;
-  --cream: #fff7ef;
+  --ink: #302735;
+  --orange: #814569;
+  --cream: #f8f4fa;
   --blue: #1769aa;
   max-width: 1000px;
   margin: 1.5rem auto;
   overflow: hidden;
   color: var(--ink);
   background: var(--cream);
-  border: 1px solid #eaded4;
+  border: 1px solid #ddd3e5;
   border-radius: 24px;
   box-shadow: 0 18px 50px rgb(21 18 15 / 12%);
 }
@@ -148,7 +282,7 @@
 .euro-artist span {
   display: block;
   margin-bottom: .2rem;
-  color: #756b64;
+  color: #72733b;
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .14em;
@@ -172,7 +306,7 @@
   background: var(--orange);
   border-radius: 50%;
   transform: rotate(-5deg);
-  box-shadow: 5px 6px 0 #ffd8c6;
+  box-shadow: 5px 6px 0 #ddd3e5;
 }
 .euro-rank strong {
   font-size: 2.25rem;
@@ -192,7 +326,7 @@
 .euro-country small {
   display: block;
   margin-bottom: .35rem;
-  color: #756b64;
+  color: #72733b;
   font-size: .68rem;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -236,7 +370,7 @@
 .euro-verdict .tag {
   padding: .35rem .7rem;
   color: var(--ink);
-  background: #ffbf47;
+  background: #a9aa6a;
   border-radius: 5px;
   font-size: .68rem;
   font-weight: 900;
@@ -245,7 +379,7 @@
   transform: rotate(-2deg);
 }
 .euro-verdict p { margin: 0; font-size: 1.1rem; }
-.euro-verdict em { color: #ffbf47; }
+.euro-verdict em { color: #a9aa6a; }
 @media (max-width: 700px) {
   .euro-hero { grid-template-columns: 1fr; }
   .euro-story { order: 2; }
@@ -257,8 +391,8 @@
 /* Full-width, centred infographic */
 body:has(.euro-infographic) #quarto-content { padding-top: 0 !important; margin-top: 0 !important; }
 body:has(.euro-infographic) main.content { margin-top: 0 !important; padding-top: 0 !important; }
-.euro-back { display: inline-flex; margin: .25rem 0 .4rem; color: #15120f; font-weight: 700; text-decoration: none; }
-.euro-back:hover { color: #f45b24; }
+.euro-back { display: inline-flex; margin: .25rem 0 .4rem; color: #302735; font-weight: 700; text-decoration: none; }
+.euro-back:hover { color: #814569; }
 body:has(.euro-infographic) .quarto-title,
 body:has(.euro-infographic) .quarto-categories { display: none; }
 .euro-infographic { width: 100%; max-width: none; margin: .25rem 0 0; }
@@ -272,7 +406,7 @@ body:has(.euro-infographic) .quarto-categories { display: none; }
 .euro-visual { margin-inline: auto; }
 
 .euro-tags { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem; margin-top: 1.5rem; }
-.euro-tag { padding: .3rem .75rem; border: 1px solid #eaded4; border-radius: 100px; color: #756b64; font-size: .75rem; font-weight: 700; }
+.euro-tag { padding: .3rem .75rem; border: 1px solid #ddd3e5; border-radius: 100px; color: #72733b; font-size: .75rem; font-weight: 700; }
 
 /* Natural image dimensions and a plain verdict label */
 .euro-infographic .euro-verdict .tag { background: transparent; padding-inline: 0; }
