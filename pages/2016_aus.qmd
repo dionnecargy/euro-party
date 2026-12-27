@@ -1,0 +1,20 @@
+---
+title: "2016 Australia "
+image: "../images/2016_aus.png"
+categories:
+  - "2016"
+  - "Australia"
+  - "Classic"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Dami Im"
+song: "Sound of Silence"
+rank: "2nd"
+video: "https://youtu.be/5ymFX91HwM0?si=K--rEs8jkkPN9wX9"
+verdict: "She was robbed and that's all I'll say. Stunning outfit. Also I was there at this contest eeeee."
+page-layout: full
+---
+
+![](../images/2016_aus.png){fig-alt="2016 Australia "}
+

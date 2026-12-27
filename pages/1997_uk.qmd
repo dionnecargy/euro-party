@@ -1,0 +1,20 @@
+---
+title: "1997 United Kingdom "
+image: "../images/1997_uk.png"
+categories:
+  - "1997"
+  - "United Kingdom"
+  - "Classic" 
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Katrina & the Waves"
+song: "Love Shine A Light"
+rank: "1st"
+video: "https://youtu.be/KwLBCKA5-ls?si=C1lWkt8Qw89IDhNA"
+verdict: "Won the year I was born so of course I love it. Great song, great hair, great 90s fashion."
+page-layout: full
+---
+
+![](../images/1997_uk.png){fig-alt="1997 United Kingdom "}
+

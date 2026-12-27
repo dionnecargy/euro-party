@@ -1,0 +1,20 @@
+---
+title: "2012 Sweden "
+image: "../images/2012_sweden.png"
+categories:
+  - "2012"
+  - "Sweden"
+  - "Solo" 
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Loreen"
+song: "Euphoria"
+rank: "1st"
+video: "https://youtu.be/Pfo-8z86x80?si=Rr8W3oC33nIYZ_1Z"
+verdict: "You've probably heard this song before. This song defined Eurovision for a new generation and dethroned [Fairytale](2009_norway.qmd) as the song with the most votes (until the 2020s). Loreen is also the second artist and first woman to win the contest twice (again in 2024 with [Tattoo](2024_sweden.qmd))!"
+page-layout: full
+---
+
+![](../images/2012_sweden.png){fig-alt="2012 Sweden "}
+

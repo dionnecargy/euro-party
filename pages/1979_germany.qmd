@@ -1,0 +1,21 @@
+---
+title: "1979 Germany "
+image: "../images/1979_germany.png"
+categories:
+  - "1979"
+  - "Germany"
+  - "Group" 
+  - "Wacky"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Dschingis Khan"
+song: "Dschingis Khan"
+rank: "4th"
+video: "https://youtu.be/MENFJQ9wz6k?si=W3DetgxkaLVKQxom"
+verdict: "Uhhhh the 70s were an interesting time..."
+page-layout: full
+---
+
+![](../images/1979_germany.png){fig-alt="1979 Germany "}
+

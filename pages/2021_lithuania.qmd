@@ -1,0 +1,21 @@
+---
+title: "2021 Lithuania "
+image: "../images/2021_lithuania.png"
+categories:
+  - "2021"
+  - "Lithuania"
+  - "Group"
+  - "Obscure"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "The Roop"
+song: "Discoteque"
+rank: "8th"
+video: "https://youtu.be/JNweec5olYw?si=DAMYZsKbjJbcYU-H"
+verdict: "Like many of the Eurovision artists in 2021, they also were meant to go in 2020. But these guys actually delivered an epic performance and was on par with their 2020 song [On Fire](https://youtu.be/1EAUxuuu1w8?si=JqGUC0TA8QR82WgL)."
+page-layout: full
+---
+
+![](../images/2021_lithuania.png){fig-alt="2021 Lithuania "}
+

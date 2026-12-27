@@ -1,0 +1,23 @@
+---
+title: "2014 Poland"
+image: "../images/2014_poland_1.png"
+categories:
+  - "2014"
+  - "Poland"
+  - "Wacky"
+  - "Solo"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Donatan & Cleo"
+song: "My Słowianie (We Are Slavic)"
+rank: "14th"
+video: "https://youtu.be/VJ920cN2HmA?si=YesRqjrs15Yg0_Sv"
+verdict: "Hard working women doing hard working jobs."
+page-layout: full
+---
+
+![](../images/2014_poland_1.png){fig-alt="2014 Poland  "}
+![](../images/2014_poland_2.png){fig-alt="2014 Poland  "}
+![](../images/2014_poland_3.png){fig-alt="2014 Poland  "}
+

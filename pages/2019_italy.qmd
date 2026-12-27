@@ -1,0 +1,19 @@
+---
+title: "2019 Italy "
+image: "../images/2019_italy.png"
+categories:
+  - "2019"
+  - "Italy"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Mahmood"
+song: "Soldi"
+rank: "2nd"
+video: "https://youtu.be/M-aoyPa41Ic?si=jQwYrTW1e8avV4Uu"
+verdict: "Just a great song and a chill guy. The outfit suits the summer vibe perfectly too."
+page-layout: full
+---
+
+![](../images/2019_italy.png){fig-alt="2019 Italy "}
+

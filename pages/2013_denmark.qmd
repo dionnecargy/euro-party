@@ -1,0 +1,19 @@
+---
+title: "2013 Denmark "
+image: "../images/2013_denmark.png"
+categories:
+  - "2013"
+  - "Denmark"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Emmelie de Forest"
+song: "Only Teardrops"
+rank: "1st"
+video: "https://youtu.be/QxVWcDevKLg?si=Vrytp9Axu2XZfmpo"
+verdict: "This was the first contest that I fully locked in and watched semi finals and grand final. A great contest and an amazing winner. And hot drummer guys. Thanks Denmark :)"
+page-layout: full
+---
+
+![](../images/2013_denmark.png){fig-alt="2013 Denmark "}
+

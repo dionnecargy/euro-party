@@ -1,0 +1,20 @@
+---
+title: "2015 Australia "
+image: "../images/2015_aus.png"
+categories:
+  - "2015"
+  - "Australia"
+  - "Solo" 
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Guy Sebastian"
+song: "Tonight Again"
+rank: "5th"
+video: "https://youtu.be/H0EhhZWXTng?si=Dv7GV6ZS7Jcp3Bla"
+verdict: "Our first ever entry into Eurovision and he made us proud 🥲🥹 Sun-smart costume option!"
+page-layout: full
+---
+
+![](../images/2015_aus.png){fig-alt="2015 Australia "}
+

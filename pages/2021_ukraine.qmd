@@ -1,0 +1,20 @@
+---
+title: "2021 Ukraine "
+image: "../images/2021_ukraine.png"
+categories:
+  - "2021"
+  - "Ukraine"
+  - "Wacky" 
+  - "Group"
+title-block: false
+infographic: true
+artist: "Go_A"
+song: "Shum"
+rank: "5th"
+video: "https://youtu.be/lqvzDkgok_g?si=kqmvrx6VXlPA-m4l"
+verdict: "Also returning artist from 2020, and this song absolutely KILLED."
+page-layout: full
+---
+
+![](../images/2021_ukraine.png){fig-alt="2021 Ukraine "}
+

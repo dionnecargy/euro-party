@@ -1,0 +1,19 @@
+---
+title: "2023 Belgium "
+image: "../images/2023_belgium.png"
+categories:
+  - "2023"
+  - "Belgium"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Gustaph"
+song: "Because Of You"
+rank: "7th"
+video: "https://youtu.be/U1xD14IMKtg?si=SO65riqBTXAewBS6"
+verdict: "BIG HAT and very camp."
+page-layout: full
+---
+
+![](../images/2023_belgium.png){fig-alt="2023 Belgium "}
+

@@ -1,0 +1,21 @@
+---
+title: "2015 Belgium "
+image: "../images/2015_belgium.png"
+categories:
+  - "2015"
+  - "Belgium"
+  - "Obscure"
+  - "Solo"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Loïc Nottet"
+song: "Rhythm Inside"
+rank: "4th"
+video: "https://youtu.be/G48p8eNhnd8?si=ARKZKTxSAU2Qkrx-"
+verdict: "Belgian Chic. Backup dancers look great. Minimalist but cool."
+page-layout: full
+---
+
+![](../images/2015_belgium.png){fig-alt="2015 Belgium "}
+

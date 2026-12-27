@@ -1,0 +1,20 @@
+---
+title: "2008 Ireland "
+image: "../images/2008_ireland.jpg"
+categories:
+  - "2008"
+  - "Ireland"
+  - "Wacky"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Dustin the Turkey"
+song: "Irelande Douze Pointe"
+rank: "DNQ"
+video: "https://youtu.be/cHFz6koIIWE?si=3UZmKnTShj3MtoQX"
+verdict: "I wonder why this didn't qualify? A song completely parodying the contest and audible boos from the crowd? Hmmm. Anyway if anyone wants to puppeteer then here's an option for you."
+page-layout: full
+---
+
+![](../images/2008_ireland.jpg){fig-alt="2008 Ireland "}
+

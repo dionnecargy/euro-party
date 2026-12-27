@@ -1,0 +1,19 @@
+---
+title: "2009 Türkiye "
+image: "../images/2009_turkiye.png"
+categories:
+  - "2009"
+  - "Türkiye"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Hadise"
+song: "Düm Tek Tek"
+rank: "4th"
+video: "https://youtu.be/TzKgojZqO5Y?si=6B3-5rY48vdJ-iBf"
+verdict: "Solid fun from Türkiye when they were in ESC, and might be a good costume option if it's hot 🥵"
+page-layout: full
+---
+
+![](../images/2009_turkiye.png){fig-alt="2009 Türkiye "}
+

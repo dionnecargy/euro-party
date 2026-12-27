@@ -1,0 +1,20 @@
+---
+title: "2023 Moldova"
+image: "../images/2023_moldova.png"
+categories:
+  - "2023"
+  - "Moldova"
+  - "Solo" 
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Pasha Parfeni"
+song: "Sarele și Luna"
+rank: "18th"
+video: "https://youtu.be/SABOfYgGk8M?si=t2_3xxWP8webtizd"
+verdict: "Bare foot, man bun, tribal vibes. Yessss."
+page-layout: full
+---
+
+![](../images/2023_moldova.png){fig-alt="2023 Moldova "}
+

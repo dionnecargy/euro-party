@@ -1,0 +1,20 @@
+---
+title: "2013 Romania "
+image: "../images/2013_romania.png"
+categories:
+  - "2013"
+  - "Romania"
+  - "Obscure"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Cezar"
+song: "It's My Life"
+rank: "13th"
+video: "https://youtu.be/VgHWFiavqjA?si=7VoiRty_Jb5a88LC"
+verdict: "This guy was talking so much shit before his performance, was arrogance personified, and then gave *that* performance... needless to say he's an obscure icon the Argy household fondly remembers."
+page-layout: full
+---
+
+![](../images/2013_romania.png){fig-alt="2013 Romania "}
+

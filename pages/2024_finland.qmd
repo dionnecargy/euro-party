@@ -1,0 +1,24 @@
+---
+title: "2024 Finland"
+image: "../images/2024_finland_1.png"
+categories:
+  - "2024"
+  - "Finland"
+  - "Wacky"
+  - "Solo" 
+  - "Group"
+title-block: false
+infographic: true
+artist: "Windows95man"
+song: "No Rules!"
+rank: "19th"
+video: "https://youtu.be/7nidDtyS0Wo?si=O1NbEMkx7YskIa9W"
+verdict: "Finland is on a generational run here and we should just let them win. Iconic."
+page-layout: full
+---
+
+![](../images/2024_finland_1.png){fig-alt="2024 Finland"}
+
+
+![](../images/2025_finland_2.png){fig-alt="2025 Finland"}
+

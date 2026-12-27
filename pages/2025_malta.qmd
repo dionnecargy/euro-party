@@ -1,0 +1,20 @@
+---
+title: "2025 Malta "
+image: "../images/2025_malta.png"
+categories:
+  - "2025"
+  - "Malta"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Miriana Conte"
+song: "Serving"
+rank: "17th"
+video: "https://youtu.be/povnGP6k0sI?si=sdnbmYCYr1Bu2YDP"
+verdict: "Serving Kant... that's exactly what she's saying and nothing more."
+page-layout: full
+---
+
+![](../images/2025_malta.png){fig-alt="2025 Malta"}
+

@@ -1,0 +1,20 @@
+---
+title: "2010 Moldova "
+image: "../images/2010_moldova.png"
+categories:
+  - "2010"
+  - "Moldova"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Sunstroke Project & Olia Tira"
+song: "Run Away"
+rank: "22nd"
+video: "https://youtu.be/pHXDMe6QV-U?si=lw920fNwbbfNgP_a"
+verdict: "They may have only placed 22nd but everyone knows Epic Sax Guy."
+page-layout: full
+---
+
+![](../images/2010_moldova.png){fig-alt="2010 Moldova "}
+

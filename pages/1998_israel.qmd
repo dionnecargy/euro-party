@@ -1,0 +1,20 @@
+---
+title: "1998 Israel "
+image: "../images/1998_israel.png"
+categories:
+  - "1998"
+  - "Israel"
+  - "Solo"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Dana International"
+song: "Diva"
+rank: "1st"
+video: "https://youtu.be/4No1oClTp_E?si=A1DrOX68LDH7fXE_"
+verdict: "She singlehandedly made Eurovision into the LGBTQI+ iconic Olympics that they are today. We thank this Diva."
+page-layout: full
+---
+
+![](../images/1998_israel.png){fig-alt="1998 Israel "}
+

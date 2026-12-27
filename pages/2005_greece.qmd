@@ -1,0 +1,20 @@
+---
+title: "2005 Greece "
+image: "../images/2005_greece.png"
+categories:
+  - "2005"
+  - "Greece"
+  - "Solo"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Helena Paparizou"
+song: "My Number One"
+rank: "1st"
+video: "https://youtu.be/rcOwvZ26KFQ?si=H2gDT2tsnvrrcgJy"
+verdict: "She brought it home for Greece for the first and only time. She is our Greek Goddess."
+page-layout: full
+---
+
+![](../images/2005_greece.png){fig-alt="2005 Greece "}
+

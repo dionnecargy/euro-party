@@ -1,0 +1,19 @@
+---
+title: "2026 Greece"
+image: "../images/2026_greece.png"
+categories:
+  - "2026"
+  - "Greece"
+  - "Wacky"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Akilas"
+song: "Ferto"
+rank: "10th"
+video: "https://youtu.be/Rfd-6uAG4Rc?si=7RcrTTf_Zxa6it9Q"
+verdict: "An absolute earworm, and Greece’s first attempt at a camp, quirky hit."
+page-layout: full
+---
+
+![](../images/2026_greece.png){fig-alt="Akilas performing Ferto for Greece"}

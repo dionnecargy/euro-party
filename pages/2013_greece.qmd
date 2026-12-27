@@ -1,0 +1,20 @@
+---
+title: "2013 Greece "
+image: "../images/2013_greece.png"
+categories:
+  - "2013"
+  - "Greece"
+  - "Group" 
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Koza Mostra feat. Agathon Iakovidis"
+song: "Alcohol Is Free"
+rank: "6th"
+video: "https://youtu.be/_AfrOZersNk?si=5iGbS5RPQ8cVUu59"
+verdict: "A greek classic and a great message? If you want to grab a bouzouki or accordian, grow a stache or wear a skirt, this fit is for you."
+page-layout: full
+---
+
+![](../images/2013_greece.png){fig-alt="2013 Greece"}
+

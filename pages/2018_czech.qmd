@@ -1,0 +1,20 @@
+---
+title: "2018 Czechia "
+image: "../images/2018_czech.png"
+categories:
+  - "2018"
+  - "Czechia"
+  - "Obscure"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Lie to Me"
+song: "Mikolas Josef"
+rank: "6th"
+video: "https://youtu.be/w0ZUuQe0shk?si=IZj-VaRMCKY1mToS"
+verdict: "Fun bop from Czechia - gotta love a good backflip."
+page-layout: full
+---
+
+![](../images/2018_czech.png){fig-alt="2018 Czechia "}
+

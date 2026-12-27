@@ -1,0 +1,20 @@
+---
+title: "1984 Sweden "
+image: "../images/1984_sweden.png"
+categories:
+  - "1984"
+  - "Sweden"
+  - "Group"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Herreys"
+song: "Diggi-Loo Diggi-Ley"
+rank: "1st"
+video: "https://youtu.be/ySOCalwr6Yo?si=I2G-2_HA6tEdOsZJ"
+verdict: "Synced up moves, matching clothes, brothers and swedes: a classic winning eurovision recipe"
+page-layout: full
+---
+
+![](../images/1984_sweden.png){fig-alt="1984 Sweden "}
+

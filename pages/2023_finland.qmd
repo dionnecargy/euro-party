@@ -1,0 +1,20 @@
+---
+title: "2023 Finland"
+image: "../images/2023_finland.png"
+categories:
+  - "2023"
+  - "Finland"
+  - "Wacky" 
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Käärijä"
+song: "Cha Cha Cha"
+rank: "2nd"
+video: "https://youtu.be/l6rS8Dv5g-8?si=_TfHxpEOw4vqpx5t"
+verdict: "I love whatever's going on in Finland. This was and still is my winner of the 2020s overall. The lyrics initally talk about how it's been a really rough week, and then he gets a few drinks. He gets progressively more drunk as the song progresses hence the tone change 3/4 of the way through."
+page-layout: full
+---
+
+![](../images/2023_finland.png){fig-alt="2023 Finland "}
+

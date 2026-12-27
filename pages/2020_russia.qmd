@@ -1,0 +1,21 @@
+---
+title: "2020 Russia "
+image: "../images/2020_russia.png"
+categories:
+  - "2020"
+  - "Russia"
+  - "Wacky"
+  - "Obscure"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Little Big"
+song: "UNO"
+rank: "NONE"
+video: "https://youtu.be/L_dWvTCdDQ4?si=IPBZbDk0xCT9190m"
+verdict: "They are incredible. This rave/comedy band also released [Skibidi](https://youtu.be/mDFBTdToRmw?si=zGFDDTrC1WxoCh6g) back in 2018. Highly encourage you to go down this rabbit hole and watch their music videos... They're based in the USA now and reported being on a government blacklist."
+page-layout: full
+---
+
+![](../images/2020_russia.png){fig-alt="2020 Russia "}
+

@@ -1,0 +1,19 @@
+---
+title: "1987 Ireland "
+image: "../images/1987_ireland.png"
+categories:
+  - "1987"
+  - "Ireland"
+  - "Classic"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Johnny Logan"
+song: "Hold Me Now"
+rank: "1st"
+video: "https://youtu.be/gl2yKH5zbyo?si=95infNR7A08D_sFe"
+verdict: "Eurovision Royalty. Johnny Logan was the first person to win Eurovision twice (and has assisted in another win for Ireland). He won in 1980 with 'What's Another Year' and assisted with the win in 1992 with 'Why Me?' performed by Linda Martin."
+page-layout: full
+---
+
+![](../images/1987_ireland.png){fig-alt="1987 Ireland "}

@@ -1,0 +1,20 @@
+---
+title: "2017 Croatia "
+image: "../images/2017_croatia.png"
+categories:
+  - "2017"
+  - "Croatia"
+  - "Obscure"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Jacques Houdek"
+song: "My Friend"
+rank: "13th"
+video: "https://youtu.be/4Sya_GIxsw0?si=FKQW9p5--NOx-h6T"
+verdict: "If you fancy wearing a half-suit half-leather jacket, I won't stop you. This guy performed a duet and nailed it."
+page-layout: full
+---
+
+![](../images/2018_croatia.png){fig-alt="2018 Croatia "}
+

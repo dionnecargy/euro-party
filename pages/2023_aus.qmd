@@ -1,0 +1,19 @@
+---
+title: "2023 Australia "
+image: "../images/2023_aus.png"
+categories:
+  - "2023"
+  - "Australia"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Voyager"
+song: "Promise"
+rank: "9th"
+video: "https://youtu.be/GSoy_mJMlMY?si=JM5jQD42mbK1qqVW"
+verdict: "KEYTARS AND GOOD VIBES"
+page-layout: full
+---
+
+![](../images/2023_aus.png){fig-alt="2023 Australia "}
+

@@ -1,0 +1,20 @@
+---
+title: "2022 Norway "
+image: "../images/2022_norway.png"
+categories:
+  - "2022"
+  - "Norway"
+  - "Wacky"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Subwoolfer"
+song: "Give That Wolf A Banana"
+rank: "10th"
+video: "https://youtu.be/adCU2rQyDeY?si=pyHZ794cTFnexPnq"
+verdict: "Iconic Norwegian performance. It was thought that the two guys were the 'What Does The Fox Say?' guys but alas that was not true. Anyway, amazing costume and dance moves."
+page-layout: full
+---
+
+![](../images/2022_norway.png){fig-alt="2022 Norway "}
+

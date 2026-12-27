@@ -1,0 +1,20 @@
+---
+title: "2018 Denmark "
+image: "../images/2018_denmark.png"
+categories:
+  - "2018"
+  - "Denmark"
+  - "Obscure"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Rasmussen"
+song: "Higher Ground"
+rank: "9th"
+video: "https://youtu.be/c0kP074Mw0k?si=J0L-nEs9V-tpbyG_"
+verdict: "Pacifist Vikings. What's not to love?"
+page-layout: full
+---
+
+![](../images/2018_denmark.png){fig-alt="2018 Denmark "}
+

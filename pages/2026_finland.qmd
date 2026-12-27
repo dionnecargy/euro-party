@@ -1,0 +1,19 @@
+---
+title: "2026 Finland "
+image: "../images/2026_finland.png"
+categories:
+  - "2026"
+  - "Finland"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Linda Lampenius x Pete Parkkonen"
+song: "Liekinheitin"
+rank: "6th"
+video: "https://youtu.be/CmPkrjTtrwE?si=ppgfAZzK1krYx4gw"
+verdict: "This honestly should've won. Violins + hot moody guys = Eurovision royalty."
+page-layout: full
+---
+
+![](../images/2026_finland.png){fig-alt="2026 Finland "}
+

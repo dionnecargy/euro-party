@@ -1,0 +1,21 @@
+---
+title: "2011 Ireland "
+image: "../images/2011_ireland.png"
+categories:
+  - "2011"
+  - "Ireland"
+  - "Group"
+  - "Wacky"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Jedward"
+song: "Lipstick"
+rank: "8th"
+video: "https://youtu.be/XgrlG6hQbNM?si=i61_E2oKqrF77BfS"
+verdict: "Twins. They brought Ireland back from a horrible slump and scored their best in 11 years. They're also just so camp."
+page-layout: full
+---
+
+![](../images/2011_ireland.png){fig-alt="2011 Ireland "}
+

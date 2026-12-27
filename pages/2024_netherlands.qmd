@@ -1,0 +1,20 @@
+---
+title: "2024 Netherlands "
+image: "../images/2024_netherlands.png"
+categories:
+  - "2024"
+  - "Netherlands"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Joost Klein"
+song: "Europapa"
+rank: "DSQ"
+video: "https://youtu.be/IiHFnmI8pxg?si=DT3LLI9k4F_hSSuK"
+verdict: "STILL FUMING THIS WAS DISQUALIFIED, all from an alleged off-camera moment where reporters were going into his face after his performance. There's a major conspiracy here. One particular country was off its rails behind the scenes and he was very vocal about it. We love Joost Klein and he will forever be robbed of his rightful victory."
+page-layout: full
+---
+
+![](../images/2024_netherlands.png){fig-alt="2024 Netherlands "}
+

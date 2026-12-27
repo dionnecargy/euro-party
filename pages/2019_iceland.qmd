@@ -1,0 +1,21 @@
+---
+title: "2019 Iceland "
+image: "../images/2019_iceland.png"
+categories:
+  - "2019"
+  - "Iceland"
+  - "Solo" 
+  - "Obscure"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Hatari"
+song: "Hatrið mun sigra"
+rank: "10th"
+video: "https://youtu.be/kTb69WkBbvs?si=6bkMLQD7GmEv4C6t"
+verdict: "I love whatever's going on in Iceland. Might be easy for some of you to get the costume."
+page-layout: full
+---
+
+![](../images/2019_iceland.png){fig-alt="2019 Iceland "}
+

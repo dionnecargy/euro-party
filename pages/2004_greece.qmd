@@ -1,0 +1,19 @@
+---
+title: "2004 Greece "
+image: "../images/2004_greece.png"
+categories:
+  - "2004"
+  - "Greece"
+  - "Solo"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Sakis Rouvas"
+song: "Shake It"
+rank: "3rd"
+video: "https://youtu.be/asZwDUTEXls?si=uxZMZCRxi6GpqWYR"
+verdict: "He singlehandedly made Greece at Eurovision a powerhouse in the 2000s. He also performed in [2009](https://youtu.be/czMloseL7yE?si=GMRytyUGTTGBF_3G) with 'This Is Our Night' which is honestly the better song. I love him. So much."
+page-layout: full
+---
+
+![](../images/2004_greece.png){fig-alt="2004 Greece "}

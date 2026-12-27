@@ -1,0 +1,21 @@
+---
+title: "2017 Italy"
+image: "../images/2017_italy.png"
+categories:
+  - "2017"
+  - "Italy"
+  - "Group" 
+  - "Wacky"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Francesco Gabbani"
+song: "Occidentali's Karma"
+rank: "6th"
+video: "https://youtu.be/KieE_MLv-ZY?si=zd2J46tV_Fer8qpg"
+verdict: "Viva l'italia. We love a good dance and a dancing monkey."
+page-layout: full
+---
+
+![](../images/2017_italy.png){fig-alt="2017 Italy"}
+

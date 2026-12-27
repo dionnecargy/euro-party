@@ -1,0 +1,21 @@
+---
+title: "2012 Russia "
+image: "../images/2012_russia.png"
+categories:
+  - "2012"
+  - "Russia"
+  - "Wacky"
+  - "Group"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Buranovskiye Babushki"
+song: "Party For Everybody"
+rank: "2nd"
+video: "https://youtu.be/BgUstrmJzyc?si=aLQYIphnxC2PXa1T"
+verdict: "ICONIC Eurovision. Eurovision's grandmothers came out to liven up the party and give everyone a great time. The smallest one is the cutest and I will fight for her forever (she barely sings and is there for the vibes). I just love that they came second too, so wholesome."
+page-layout: full
+---
+
+![](../images/2012_russia.png){fig-alt="2012 Russia "}
+

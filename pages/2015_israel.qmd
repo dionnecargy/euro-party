@@ -1,0 +1,20 @@
+---
+title: "2015 Israel"
+image: "../images/2015_israel.png"
+categories:
+  - "2015"
+  - "Israel"
+  - "Solo"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Nadav Guedj"
+song: "Golden Boy"
+rank: "9th"
+video: "https://youtu.be/-w-2K9U8UIs?si=lCZF6U8k6UZ-mwA6"
+verdict: "I want to be a golden boy."
+page-layout: full
+---
+
+![](../images/2015_israel.png){fig-alt="2015 Israel "}
+

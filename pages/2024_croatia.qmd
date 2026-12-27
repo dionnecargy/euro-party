@@ -1,0 +1,20 @@
+---
+title: "2024 Croatia "
+image: "../images/2024_croatia.png"
+categories:
+  - "2024"
+  - "Croatia"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Baby Lasagna"
+song: "Rim Tim Tagi Dim"
+rank: "2nd"
+video: "https://youtu.be/YIBjarAiAVc?si=5Iry0v86AywXBQ91"
+verdict: "Bring out your doilies for a punk/rock anthem by a guy named Baby Lasagna who loves his cat. Only at Eurovision."
+page-layout: full
+---
+
+![](../images/2024_croatia.png){fig-alt="2024 Croatia "}
+

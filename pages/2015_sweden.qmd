@@ -1,0 +1,19 @@
+---
+title: "2015 Sweden "
+image: "../images/2015_sweden.png"
+categories:
+  - "2015"
+  - "Sweden"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Måns Zelmerlöw"
+song: "Heroes"
+rank: "1st"
+video: "https://youtu.be/5sGOwFVUU0I?si=BU2n4qUVbaW7RtLG"
+verdict: "He was a delicious treat*. Innovated Eurovision to include visual effects in a new way. (*Past tense is on purpose, but that's a whole other story we don't need to go into. I'm choosing to use my brain from 2015 and remember how I barked viciously when he was on the screen.)"
+page-layout: full
+---
+
+![](../images/2015_sweden.png){fig-alt="2015 Sweden "}
+

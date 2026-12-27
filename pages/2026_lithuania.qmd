@@ -1,0 +1,19 @@
+---
+title: "2026 Lithuania"
+image: "../images/2026_lithuania.png"
+categories:
+  - "2026"
+  - "Lithuania"
+  - "Wacky"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Lion Ceccah"
+song: "Sólo Quiero Más"
+rank: "22nd"
+video: "https://youtu.be/RYmEt4mm_oU?si=TlZHbjotbEexsxxy"
+verdict: "Lion Ceccah claims to be of extraterretrial origin and describes himself as a silver metallic humanoid being. Sure."
+page-layout: full
+---
+
+![](../images/2026_lithuania.png){fig-alt="2026 Lithuania"}

@@ -1,0 +1,20 @@
+---
+title: "2026 Armenia "
+image: "../images/2026_armenia.png"
+categories:
+  - "2026"
+  - "Armenia"
+  - "Wacky"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Simón"
+song: "Paloma Rumba"
+rank: "DNQ"
+video: "https://youtu.be/Pw8UJGEDF-4?si=0GXugQ2bdAq2xN_B"
+verdict: "A song about stress at work? yeah that's great thanks."
+page-layout: full
+---
+
+![](../images/2026_armenia.png){fig-alt="2026 Armenia "}
+

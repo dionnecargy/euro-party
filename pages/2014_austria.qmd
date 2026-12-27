@@ -1,0 +1,20 @@
+---
+title: "2014 Austria "
+image: "../images/2014_austria.png"
+categories:
+  - "2014"
+  - "Austria"
+  - "Classic"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Conchita Wurst"
+song: "Rise Like A Pheonix"
+rank: "1st"
+video: "https://youtu.be/QRUIava4WRM?si=ONkvfMnBRb4WE-fp"
+verdict: "If I've ever talked about Eurovision with you, she's come up in conversation. She's literally a goddess. She's the icon of this event. She's everything. We cannot have enough Conchita. Please. I love her. I want to meet her."
+page-layout: full
+---
+
+![](../images/2014_austria.png){fig-alt="2014 Austria "}
+

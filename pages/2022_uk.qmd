@@ -1,0 +1,19 @@
+---
+title: "2022 United Kingdom "
+image: "../images/2022_uk.png"
+categories:
+  - "2022"
+  - "United Kingdom"
+  - "Solo" 
+title-block: false
+infographic: true
+artist: "Sam Rider"
+song: "Space Man"
+rank: "2nd"
+video: "https://youtu.be/RZ0hqX_92zI?si=vlomFYwsNAIyYDIW"
+verdict: "First time the UK didn't come last or near-last and best finish since 1998. What a guy."
+page-layout: full
+---
+
+![](../images/2022_uk.png){fig-alt="2022 United Kingdom "}
+

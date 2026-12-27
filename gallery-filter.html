@@ -1,0 +1,58 @@
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const search = document.querySelector("#listing-listing .search");
+  const buttons = document.querySelectorAll("[data-gallery-category]");
+  let activeCategory = "";
+
+  if (!search || !buttons.length) return;
+
+  function syncButtons() {
+    buttons.forEach(function (button) {
+      const isActive = button.dataset.galleryCategory === activeCategory;
+      button.classList.toggle("active", isActive);
+      button.setAttribute("aria-pressed", isActive.toString());
+    });
+  }
+
+  function filterGallery() {
+    const listing = window["quarto-listings"]["listing-listing"];
+    if (!listing) return;
+
+    if (!activeCategory) {
+      listing.filter();
+      return;
+    }
+
+    listing.filter(function (item) {
+      const encodedCategories = item.values().categories;
+      if (!encodedCategories) return false;
+
+      const categories = decodeURIComponent(atob(encodedCategories)).split(",");
+      return categories.includes(activeCategory);
+    });
+  }
+
+  buttons.forEach(function (button) {
+    button.addEventListener("click", function () {
+      activeCategory = button.dataset.galleryCategory;
+      search.value = "";
+      filterGallery();
+      syncButtons();
+    });
+  });
+
+  search.addEventListener("input", function () {
+    activeCategory = "";
+    filterGallery();
+    syncButtons();
+  });
+
+  document.querySelectorAll(".listing-category").forEach(function (tag) {
+    tag.addEventListener("click", function () {
+      activeCategory = tag.textContent.trim();
+      filterGallery();
+      syncButtons();
+    });
+  });
+});
+</script>

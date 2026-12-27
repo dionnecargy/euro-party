@@ -1,0 +1,21 @@
+---
+title: "2012 Ireland "
+image: "../images/2012_ireland.png"
+categories:
+  - "2012"
+  - "Ireland"
+  - "Group"
+  - "Wacky"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Jedward"
+song: "Waterline"
+rank: "19th"
+video: "https://youtu.be/e1cuimKLNpU?si=xJifnUvKqb-p8SCD"
+verdict: "Not as great as [Lipstick](2011_ireland.qmd) but fun to see them back the following year. Synced up dance moves and camp vibes, thank you Jedward."
+page-layout: full
+---
+
+![](../images/2012_ireland.png){fig-alt="2012 Ireland "}
+

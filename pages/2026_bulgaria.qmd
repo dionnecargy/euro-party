@@ -1,0 +1,19 @@
+---
+title: "2026 Bulgaria "
+image: "../images/2026_bulgaria.png"
+categories:
+  - "2026"
+  - "Bulgaria"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Dara"
+song: "Bangaranga"
+rank: "1st"
+video: "https://youtu.be/EltgrumKJfk?si=M01utQe20YnQpYRk"
+verdict: "Literal bratz doll. Fun face mask too."
+page-layout: full
+---
+
+![](../images/2026_bulgaria.png){fig-alt="2026 Bulgaria "}
+

@@ -1,0 +1,29 @@
+---
+title: "Euro Party Gallery"
+toc: false
+include-after-body: gallery-filter.html
+listing:
+  contents: pages
+  type: grid
+  categories: false
+  filter-ui: true
+  sort-ui: false
+  sort: "title desc"
+  fields: [image, title, categories]
+  image-height: 260px
+  grid-columns: 3
+  page-size: 100
+---
+
+You can search by year or country, select a tag to filter the gallery, or open a photo’s page.
+
+This is my no means a complete list of every outfit ever at Eurovision, but definitely some good ones mixed in with some of my favourite artists over the years. 
+
+<div class="gallery-filters" role="group" aria-label="Filter photos by collection">
+  <button type="button" class="btn btn-sm btn-outline-primary active" data-gallery-category="" aria-pressed="true">All</button>
+  <button type="button" class="btn btn-sm btn-outline-primary" data-gallery-category="Group" aria-pressed="false">Group</button>
+  <button type="button" class="btn btn-sm btn-outline-primary" data-gallery-category="Solo" aria-pressed="false">Solo</button>
+  <button type="button" class="btn btn-sm btn-outline-primary" data-gallery-category="Wacky" aria-pressed="false">Wacky</button>
+  <button type="button" class="btn btn-sm btn-outline-primary" data-gallery-category="Obscure" aria-pressed="false">Obscure</button>
+  <button type="button" class="btn btn-sm btn-outline-primary" data-gallery-category="Classic" aria-pressed="false">Classic</button>
+</div>

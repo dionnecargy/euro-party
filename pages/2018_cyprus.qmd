@@ -1,0 +1,19 @@
+---
+title: "2018 Cyprus "
+image: "../images/2018_cyprus.png"
+categories:
+  - "2018"
+  - "Cyprus"
+  - "Solo" 
+title-block: false
+infographic: true
+artist: "Eleni Foureira"
+song: "Fuego"
+rank: "2nd"
+video: "https://youtu.be/vyDTbJ4wenY?si=OGjM2sgMEnfS67Dx"
+verdict: "Best ever place for Cyprus, and honestly should've won. Greece gave her 12 points. But so did a bunch of other countries so it's fine..."
+page-layout: full
+---
+
+![](../images/2018_cyprus.png){fig-alt="2018 Cyprus "}
+

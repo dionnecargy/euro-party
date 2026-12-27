@@ -1,0 +1,20 @@
+---
+title: "1981 United Kingdom "
+image: "../images/1981_uk.png"
+categories:
+  - "1981"
+  - "United Kingdom"
+  - "Group"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Bucks Fizz"
+song: "Making Your Mind Up"
+rank: "1st"
+video: "https://youtu.be/DszqGGSY4oo?si=JiZQAJ8vSbhZ0nDR"
+verdict: "Adult teletubbies having a gay ol' time."
+page-layout: full
+---
+
+![](../images/1981_uk.png){fig-alt="1981 United Kingdom "}
+

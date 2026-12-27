@@ -1,0 +1,19 @@
+---
+title: "2021 Norway"
+image: "../images/2021_norway.png"
+categories:
+  - "2021"
+  - "Norway"
+  - "Wacky"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Tix"
+song: "Fallen Angel"
+rank: "18th"
+video: "https://youtu.be/F0r3vmGLzZU?si=sWOxBlCsUU81RfP0"
+verdict: "If anyone's looking to ascend..."
+page-layout: full
+---
+
+![](../images/2021_norway.png){fig-alt="2021 Norway"}

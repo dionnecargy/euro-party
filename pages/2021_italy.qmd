@@ -1,0 +1,20 @@
+---
+title: "2021 Italy "
+image: "../images/2021_italy.png"
+categories:
+  - "2021"
+  - "Italy"
+  - "Classic"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Måneskin"
+song: "Zitti E Buoni"
+rank: "1st"
+video: "https://youtu.be/RVH5dn1cxAQ?si=5PZvoKZm3Wn2mgBE"
+verdict: "We get to claim Måneskin as Eurovision heroes. Italian rock was definitely what the doctor ordered after the pandemic."
+page-layout: full
+---
+
+![](../images/2021_italy.png){fig-alt="2021 Italy "}
+

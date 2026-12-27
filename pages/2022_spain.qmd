@@ -1,0 +1,19 @@
+---
+title: "2022 Spain"
+image: "../images/2022_spain.png"
+categories:
+  - "2022"
+  - "Spain"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Chanel"
+song: "SloMo"
+rank: "3rd"
+video: "https://youtu.be/jSQYTt4xg3I?si=OpvapXRiVx-Cw8B-"
+verdict: "Finally Spain giving full spanish vibes."
+page-layout: full
+---
+
+![](../images/2022_spain.png){fig-alt="2022 Spain "}
+

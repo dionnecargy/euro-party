@@ -1,0 +1,19 @@
+---
+title: "2002 Greece"
+image: "../images/2002_greece.png"
+categories:
+  - "2002"
+  - "Greece"
+  - "Wacky"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Michalis Rakintzis"
+song: "S.A.G.A.P.O."
+rank: "17th"
+video: "https://youtu.be/Rfd-6uAG4Rc?si=7RcrTTf_Zxa6it9Q"
+verdict: "S'AGAPO means I love you in Greek. Idk if anyone actually said it to this guy. Could've actually got some of the notes he was trying to reach."
+page-layout: full
+---
+
+![](../images/2002_greece.png){fig-alt="2002 Greece"}

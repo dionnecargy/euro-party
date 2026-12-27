@@ -1,0 +1,20 @@
+---
+title: "2022 Ukraine "
+image: "../images/2022_ukraine.png"
+categories:
+  - "2022"
+  - "Ukraine"
+  - "Group"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Kalush Orchestra"
+song: "Stefania"
+rank: "1st"
+video: "https://youtu.be/F1fl60ypdLs?si=Ajl3MD7PyG7K6k5Q"
+verdict: "You cannot sit still listening to this song. The costumes are amazing. So Eurovision. Go Ukraine."
+page-layout: full
+---
+
+![](../images/2022_ukraine.png){fig-alt="2022 Ukraine "}
+

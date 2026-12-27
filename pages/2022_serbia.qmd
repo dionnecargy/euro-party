@@ -1,0 +1,21 @@
+---
+title: "2022 Serbia "
+image: "../images/2022_serbia.png"
+categories:
+  - "2022"
+  - "Serbia"
+  - "Solo" 
+  - "Group"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Konstrakta"
+song: "In Corpore Sano"
+rank: "5th"
+video: "https://youtu.be/nBtQj1MfNYA?si=E8436Q2LdJaMmebm"
+verdict: "Performance art peak. I could watch her wash her hands for hours."
+page-layout: full
+---
+
+![](../images/2022_serbia.png){fig-alt="2022 Serbia "}
+

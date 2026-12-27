@@ -1,0 +1,20 @@
+---
+title: "2017 Azerbaijan "
+image: "../images/2017_azerbaijan.png"
+categories:
+  - "2017"
+  - "Azerbaijan"
+  - "Obscure"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Dihaj"
+song: "Skeletons"
+rank: "14th"
+video: "https://youtu.be/g_HSRHqd_7s?si=Rt1MnnAjd3q0dGnN"
+verdict: "Obscure but awesome choice, also really different song choice for Azerbaijan."
+page-layout: full
+---
+
+![](../images/2017_azerbaijan.png){fig-alt="2017 Azerbaijan "}
+

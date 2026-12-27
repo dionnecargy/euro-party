@@ -1,0 +1,20 @@
+---
+title: "2025 Norway "
+image: "../images/2025_norway.png"
+categories:
+  - "2025"
+  - "Norway"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Kyle Alessandro"
+song: "Lighter"
+rank: "18th"
+video: "https://youtu.be/gQOGxx6Fk9k?si=Wgl2cpNAIdde8sRU"
+verdict: "This twink from Norway genuinely served."
+page-layout: full
+---
+
+![](../images/2025_norway.png){fig-alt="2025 Norway "}
+

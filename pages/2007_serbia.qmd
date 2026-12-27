@@ -1,0 +1,21 @@
+---
+title: "2007 Serbia "
+image: "../images/2007_serbia.png"
+categories:
+  - "2007"
+  - "Serbia"
+  - "Classic"
+  - "Group"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Marija Šerifović"
+song: "Molitva"
+rank: "1st"
+video: "https://youtu.be/vWj58UP_ENY?si=ON-xtZ0SJNBFLqjj"
+verdict: "First time Serbia performed as an independent country in Eurovision and served so much lesbian passion. Go Serbia!"
+page-layout: full
+---
+
+![](../images/2007_serbia.png){fig-alt="2007 Serbia "}
+

@@ -1,0 +1,21 @@
+---
+title: "2023 Croatia "
+image: "../images/2023_croatia.png"
+categories:
+  - "2023"
+  - "Croatia"
+  - "Wacky" 
+  - "Group"
+title-block: false
+infographic: true
+artist: "Let 3"
+song: "Mama ŠČ"
+rank: "13th"
+video: "https://youtu.be/hGuGfdEJ5Pw?si=bdVhPVIs5M_v8BkJ"
+verdict: "Everything about this performance is confusing and I love it so much."
+page-layout: full
+---
+
+![](../images/2023_croatia.png){fig-alt="2023 Croatia "}
+![](../images/2023_croatia_2.png){fig-alt="2023 Croatia  "}
+

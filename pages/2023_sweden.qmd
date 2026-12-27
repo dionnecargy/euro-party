@@ -1,0 +1,19 @@
+---
+title: "2023 Sweden "
+image: "../images/2023_sweden.png"
+categories:
+  - "2023"
+  - "Sweden"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Loreen"
+song: "Tattoo"
+rank: "1st"
+video: "https://youtu.be/BE2Fj0W4jP4?si=baTIz6Uq2g1mZZo2"
+verdict: "Queen Loreen came back 10 years later after [Euphoria](2013_sweden.qmd) with a sandwich press and won the contest again. All hail Loreen."
+page-layout: full
+---
+
+![](../images/2023_sweden.png){fig-alt="2023 Sweden "}
+

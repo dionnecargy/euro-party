@@ -1,0 +1,19 @@
+---
+title: "2019 Netherlands "
+image: "../images/2019_netherlands.png"
+categories:
+  - "2019"
+  - "Netherlands"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Duncan Laurence"
+song: "Arcade"
+rank: "1st"
+video: "https://youtu.be/R3D-r4ogr7s?si=nugYe3wKdFw1t_1F"
+verdict: "Genuinely incredible bi-con."
+page-layout: full
+---
+
+![](../images/2019_netherlands.png){fig-alt="2019 Netherlands "}
+

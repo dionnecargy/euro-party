@@ -1,0 +1,19 @@
+---
+title: "2019 Norway "
+image: "../images/2019_norway.png"
+categories:
+  - "2019"
+  - "Norway"
+  - "Group"
+title-block: false
+infographic: true
+artist: "KEiiNO"
+song: "Spirit In The Sky"
+rank: "6th"
+video: "https://youtu.be/Ovt7YGHAj8I?si=6nkhjAKNy5i-TUi8"
+verdict: "WE NEED MORE NORDIC JOIK SINGING IN EUROVISION. Joik is a type of singing from the indigenous Sámi people in the north of Norway, Sweden, Finland and Russia and is just so cool. Frozen intro vibes."
+page-layout: full
+---
+
+![](../images/2019_norway.png){fig-alt="2019 Norway "}
+

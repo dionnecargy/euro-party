@@ -1,0 +1,21 @@
+---
+title: "2004 Ukraine "
+image: "../images/2004_ukraine.png"
+categories:
+  - "2004"
+  - "Ukraine"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Ruslana"
+song: "Wild Dances"
+rank: "1st"
+video: "https://youtu.be/10XR67NQcAc?si=DAzpFMaiRNJIatXl"
+verdict: "First time Ukraine entered the contest and they crushed it."
+page-layout: full
+---
+
+![](../images/2004_ukraine.png){fig-alt="2004 Ukraine "}
+
+

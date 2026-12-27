@@ -1,0 +1,19 @@
+---
+title: "2024 Armenia "
+image: "../images/2024_armenia.png"
+categories:
+  - "2024"
+  - "Armenia"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Ladaniva"
+song: "Jako"
+rank: "8th"
+video: "https://youtu.be/hAYXDoZzAyE?si=dQ9dsLSpwLmenaBW"
+verdict: "Really different vibes from Armenia this year and so much fun. Love the traditional outfits!"
+page-layout: full
+---
+
+![](../images/2024_armenia.png){fig-alt="2024 Armenia "}
+

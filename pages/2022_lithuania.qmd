@@ -1,0 +1,20 @@
+---
+title: "2022 Latvia"
+image: "../images/2022_latvia.png"
+categories:
+  - "2022"
+  - "Latvia"
+  - "Group"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Citi Zēni"
+song: "Eat Your Salad"
+rank: "DNQ"
+video: "https://youtu.be/TM0_0WfuxSk?si=0_YY5GDpOxQUqsQB"
+verdict: "'I don't eat meat, I eat veggies and pussy.'"
+page-layout: full
+---
+
+![](../images/2022_lithuania.png){fig-alt="2022 Latvia"}
+

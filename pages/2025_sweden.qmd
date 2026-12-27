@@ -1,0 +1,19 @@
+---
+title: "2025 Sweden "
+image: "../images/2025_sweden.png"
+categories:
+  - "2025"
+  - "Sweden"
+  - "Group"
+title-block: false
+infographic: true
+artist: "KAJ"
+song: "Bara Bada Bastu"
+rank: "4th"
+video: "https://youtu.be/WSh7U3m9KgA?si=P80X6NSVgxear4oQ"
+verdict: "My personal winners of the 2025 ESC. Absolute class and first instance of the Vörå dialect of Finno-Swedish. The backup dancers are incredible and might be a good outfit if it's hot 😅"
+page-layout: full
+---
+
+![](../images/2025_sweden.png){fig-alt="2025 Sweden "}
+

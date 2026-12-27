@@ -1,0 +1,21 @@
+---
+title: "2009 Greece "
+image: "../images/2009_greece.png"
+categories:
+  - "2009"
+  - "Greece"
+  - "Solo"
+  - "Classic"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Sakis Rouvas"
+song: "This Is Our Night"
+rank: "7th"
+video: "https://youtu.be/czMloseL7yE?si=Nv5UqML_JyqY_LLT"
+verdict: "Greece's official show pony, I mean ... absolute star. Killer dance moves, might be getting hit with a defibrillator, a treadmill that opens up into a Greek flag? What else could you want in a performance?"
+page-layout: full
+---
+
+![](../images/2009_greece.png){fig-alt="2009 Greece "}
+

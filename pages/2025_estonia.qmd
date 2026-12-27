@@ -1,0 +1,21 @@
+---
+title: "2025 Estonia "
+image: "../images/2025_estonia.png"
+categories:
+  - "2025"
+  - "Estonia"
+  - "Solo"
+  - "Group"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Tommy Cash"
+song: "Espresso Macchiato"
+rank: "3rd"
+video: "https://youtu.be/9b9Z5HSCXOI?si=OPumrYyWM0nUrnfV"
+verdict: "Cinema."
+page-layout: full
+---
+
+![](../images/2025_estonia.png){fig-alt="2025 Estonia "}
+

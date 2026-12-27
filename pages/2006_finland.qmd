@@ -1,0 +1,20 @@
+---
+title: "2006 Finland "
+image: "../images/2006_finland.png"
+categories:
+  - "2006"
+  - "Finland"
+  - "Group"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Lordi"
+song: "Hard Rock Hallelujah"
+rank: "1st"
+video: "https://youtu.be/gAh9NRGNhUU?si=YdSLmY4QlikewnbS"
+verdict: "HARD ROCK HALLELUJAHHHHHHHH. First of many wacky Finnish costumes and amazing tunes."
+page-layout: full
+---
+
+![](../images/2006_finland.png){fig-alt="2006 Finland "}
+

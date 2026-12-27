@@ -1,0 +1,19 @@
+---
+title: "2024 Italy "
+image: "../images/2024_italy.png"
+categories:
+  - "2024"
+  - "Italy"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Angelina Mango"
+song: "La Noia"
+rank: "7th"
+video: "https://youtu.be/zp1FXHjkjpQ?si=TLwOTat4fv3n_2Fj"
+verdict: "I want to be her?"
+page-layout: full
+---
+
+![](../images/2024_italy.png){fig-alt="2024 Italy "}
+

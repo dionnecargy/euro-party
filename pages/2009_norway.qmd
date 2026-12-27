@@ -1,0 +1,20 @@
+---
+title: "2009 Norway "
+image: "../images/2009_norway.png"
+categories:
+  - "2009"
+  - "Norway"
+  - "Classic"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Alexander Rybak"
+song: "Fairytale"
+rank: "1st"
+video: "https://youtu.be/WXwgZL4zx9o?si=bPq1SSEPeZXsRtyQ"
+verdict: "This was *the* Eurovision song for at least a decade until it was dethroned by [Euphoria](2012_sweden.qmd) in 2012. He scored the most votes ever *and* he did it with boyish charm and a violin. What a guy. Let's just forget that he went back in 2018..."
+page-layout: full
+---
+
+![](../images/2009_norway.png){fig-alt="2009 Norway "}
+

@@ -1,0 +1,20 @@
+---
+title: "2024 Switzerland "
+image: "../images/2024_switzerland.png"
+categories:
+  - "2024"
+  - "Switzerland"
+  - "Wacky"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Nemo"
+song: "The Code"
+rank: "1st"
+video: "https://youtu.be/CO_qJf-nW0k?si=WuTlOAXgP_Lq16Ek"
+verdict: "Incredible vocals. They nailed it. One of two non-binary folk to perform in the contest for the first time! I picked this to win from the moment I heard it oop."
+page-layout: full
+---
+
+![](../images/2024_switzerland.png){fig-alt="2024 Switzerland "}
+

@@ -1,0 +1,21 @@
+---
+title: "2025 Australia "
+image: "../images/2025_aus.png"
+categories:
+  - "2025"
+  - "Australia"
+  - "Wacky"
+  - "Solo"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Go-Jo"
+song: "Milkshake Man"
+rank: "DNQ"
+video: "https://youtu.be/EJ0RdIU_G8g?si=mSG6yLXpuhjfQgFJ"
+verdict: "Look, we tried with the kookie and it kinda didn't go so great on the vocals..."
+page-layout: full
+---
+
+![](../images/2025_aus.png){fig-alt="2025 Australia "}
+

@@ -1,0 +1,19 @@
+---
+title: "2022 Australia "
+image: "../images/2022_aus.png"
+categories:
+  - "2022"
+  - "Australia"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Sheldon Riley"
+song: "Not The Same"
+rank: "15th"
+video: "https://youtu.be/wosfFz2FJPU?si=x4FpEjHuPU-emxbq"
+verdict: "This is really the time when Europe was so done with us being in the contest... cause he killed it and should've been top 5. But I'm not salty at all."
+page-layout: full
+---
+
+![](../images/2022_aus.png){fig-alt="2022 Australia "}
+

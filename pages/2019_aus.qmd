@@ -1,0 +1,20 @@
+---
+title: "2019 Australia "
+image: "../images/2019_aus.png"
+categories:
+  - "2019"
+  - "Australia"
+  - "Solo"
+  - "Classic"
+title-block: false
+infographic: true
+artist: "Kate Miller-Heidke"
+song: "Zero Gravity"
+rank: "9th"
+video: "https://youtu.be/Eo5H62mCIsg?si=f2zyFj5nPEvDPpYI"
+verdict: "She did us proud and was robbed big time. She was literally flying, maintaining an operatic voice, reaching new highs, and singing about postnatal depression."
+page-layout: full
+---
+
+![](../images/2019_aus.png){fig-alt="2019 Australia "}
+

@@ -1,0 +1,24 @@
+project:
+  type: website
+
+website:
+  title: "It's Crazy, It's Party"
+  favicon: favicon.png
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+filters:
+  - _infographic.lua
+  - easycarousel
+  - quarto
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true

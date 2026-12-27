@@ -1,0 +1,21 @@
+---
+title: "2014 France "
+image: "../images/2014_france.png"
+categories:
+  - "2014"
+  - "France"
+  - "Group"
+  - "Solo"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Twin Twin"
+song: "Moustache"
+rank: "26th"
+video: "https://youtu.be/vjkqciwP034?si=378okDP11CSImUjW"
+verdict: "They got two points. I honestly loved the vibes but oof. The band actually has two twins and one totally looks like Weird Al."
+page-layout: full
+---
+
+![](../images/2014_france.png){fig-alt="2014 France"}
+

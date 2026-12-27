@@ -1,0 +1,21 @@
+---
+title: "2007 Ukraine "
+image: "../images/2007_ukraine.png"
+categories:
+  - "2007"
+  - "Ukraine"
+  - "Wacky"
+  - "Solo"
+  - "Group"
+title-block: false
+infographic: true
+artist: "Verka Serduchka"
+song: "Dancing Lasha Tumbai"
+rank: "2nd"
+video: "https://youtu.be/hfjHJneVonE?si=pgMUEcLUI8dMPE7D"
+verdict: "Iconic. The dance moves. The costumes. The bop. The queerness. The hidden political message ('Russia goodbye' or Lasha Tumbai?)."
+page-layout: full
+---
+
+![](../images/2007_ukraine.png){fig-alt="2007 Ukraine "}
+

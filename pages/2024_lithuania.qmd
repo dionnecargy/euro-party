@@ -1,0 +1,21 @@
+---
+title: "2024 Lithuania"
+image: "../images/2024_lithuania_1.png"
+categories:
+  - "2024"
+  - "Lithuania"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Silveester Belt"
+song: "Luktelk"
+rank: "14th"
+video: "https://youtu.be/N8YuQzJLR_k?si=fNcIeXzONgyzjMqi"
+verdict: "Cool guy, different from Lithuania, and cool nose accessory."
+page-layout: full
+---
+
+![](../images/2024_lithuania_1.png){fig-alt="2024 Lithuania"}
+
+![](../images/2024_lithuania_2.png){fig-alt="2024 Lithuania"}
+

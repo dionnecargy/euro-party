@@ -1,0 +1,20 @@
+---
+title: "2026 Austria "
+image: "../images/2026_austria.png"
+categories:
+  - "2026"
+  - "Austria"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Cosmó"
+song: "Tanzschein"
+rank: "24th"
+video: "https://youtu.be/54QfFpYXFH4?si=E3ViG_bjvNGNIn-u"
+verdict: "Deep voice, macarena-like dance moves, and awesome make-up. Yes."
+page-layout: full
+---
+
+![](../images/2026_austria.png){fig-alt="2026 Austria "}
+

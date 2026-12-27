@@ -1,0 +1,20 @@
+---
+title: "1974 Sweden "
+image: "../images/1974_sweden.png"
+categories:
+  - "1974"
+  - "Sweden"
+  - "Classic"
+  - "Group"
+title-block: false
+infographic: true
+artist: "ABBA"
+song: "Waterloo"
+rank: "1st"
+video: "https://youtu.be/kfYp3HLHuA4?si=N2WMb-2q0em6fF0B"
+verdict: "You know this song. Iconic. This created ABBA."
+page-layout: full
+---
+
+![](../images/1974_sweden.png){fig-alt="1974 Sweden "}
+

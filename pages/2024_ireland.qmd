@@ -1,0 +1,20 @@
+---
+title: "2024 Ireland "
+image: "../images/2024_ireland.jpeg"
+categories:
+  - "2024"
+  - "Ireland"
+  - "Solo"
+  - "Wacky"
+title-block: false
+infographic: true
+artist: "Bambie Thug"
+song: "Doomsday Blue"
+rank: "6th"
+video: "https://youtu.be/UMq8ofCstMQ?si=xGCthZ1Y1tsFZI-S"
+verdict: "Look when this first came out, I wasn't a fan. But they nailed it and brought Ireland back again from the depths of disqualification purgatory. Also this was coincidentally one of two non-binary people that competed this year - first people in Eurovision history!"
+page-layout: full
+---
+
+![](../images/2024_ireland.jpeg){fig-alt="2024 Ireland "}
+

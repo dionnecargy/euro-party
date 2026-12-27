@@ -1,0 +1,21 @@
+---
+title: "2014 Latvia "
+image: "../images/2014_latvia.png"
+categories:
+  - "2014"
+  - "Latvia"
+  - "Obscure"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Aarzemnieki"
+song: "Cake To Bake"
+rank: "DNQ"
+video: "https://www.youtube.com/watch?v=h0D1Ya3NBQs"
+verdict: "They tried. The shaker guy is an obscure icon. He's really carrying the team here."
+page-layout: full
+---
+
+![](../images/2014_latvia.png){fig-alt="2014 Latvia"}
+![](../images/2014_latvia_2.png){fig-alt="2014 Latvia"}
+

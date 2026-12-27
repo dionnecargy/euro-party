@@ -1,0 +1,19 @@
+---
+title: "2026 Australia "
+image: "../images/2026_aus.png"
+categories:
+  - "2026"
+  - "Australia"
+  - "Solo"
+title-block: false
+infographic: true
+artist: "Delta Goodrem"
+song: "Eclipse"
+rank: "4th"
+video: "https://youtu.be/QMm2aqdsrOU?si=FjKn8vvpuIWwX1XJ"
+verdict: "Not *her* best song but Europe loved it. I mean it had epic vocals, a piano, a piano that lifted her up, and sparks."
+page-layout: full
+---
+
+![](../images/2026_aus.png){fig-alt="2026 Australia "}
+

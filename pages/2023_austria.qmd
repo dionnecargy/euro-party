@@ -1,0 +1,20 @@
+---
+title: "2023 Austria "
+image: "../images/2023_austria.png"
+categories:
+  - "2023"
+  - "Austria"
+  - "Group"
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Teya & Salena"
+song: "Who The Hell Is Edgar?"
+rank: "15th"
+video: "https://youtu.be/8uk64V9h0Ko?si=z9b45GxnQwwtHdtI"
+verdict: "*Po po po po po po po po po po po po po po po po*"
+page-layout: full
+---
+
+![](../images/2023_austria.png){fig-alt="2023 Austria "}
+

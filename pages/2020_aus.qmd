@@ -1,0 +1,21 @@
+---
+title: "2020 Australia "
+image: "../images/2020_aus.png"
+categories:
+  - "2020"
+  - "Australia"
+  - "Wacky" 
+  - "Solo" 
+  - "Obscure"
+title-block: false
+infographic: true
+artist: "Montaigne"
+song: "Don't Break Me"
+rank: "NONE"
+video: "https://youtu.be/gr-wWxu4974?si=x1ckz5C37Oss4SjQ"
+verdict: "There wasn't a contest this year, but I did go see this live at the Gold Coast before everything shut down. We're not going to mention her 2021 performance."
+page-layout: full
+---
+
+![](../images/2020_aus.png){fig-alt="2020 Australia "}
+
