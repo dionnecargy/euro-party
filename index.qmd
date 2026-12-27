@@ -1,5 +1,4 @@
 ---
-title: "Euro Party Gallery"
 toc: false
 include-after-body: gallery-filter.html
 listing:
@@ -15,9 +14,57 @@ listing:
   page-size: 100
 ---
 
-You can search by year or country, select a tag to filter the gallery, or open a photo’s page.
+# Eurovision Song Contest: A Guide Made With Love
 
-This is my no means a complete list of every outfit ever at Eurovision, but definitely some good ones mixed in with some of my favourite artists over the years. 
+If you'd like to get a taste of Eurovision, I've prepared three different playlists to kick-start your journey:
+
+::: {.playlist-grid aria-label="Eurovision YouTube playlists"}
+::: {.playlist-card}
+<span class="playlist-kicker">Playlist 1</span>
+
+### The Classics {.playlist-title}
+
+Winners and legendary-status songs.
+
+[Watch on YouTube](https://youtube.com/playlist?list=PLFCW7wuJAbUs&si=Chh3OnQq_ITBpncm){.playlist-button target="_blank" rel="noopener noreferrer" aria-label="Open Eurovision: The Classics playlist on YouTube"}
+:::
+
+::: {.playlist-card}
+<span class="playlist-kicker">Playlist 2</span>
+
+### Icons {.playlist-title}
+
+Fun, wild, wacky, costume- or prop-forward hits and misses.
+
+[Watch on YouTube](https://youtube.com/playlist?list=PLfP7tHVEG0vE&si=NeQrjP0fnn6-0FSS){.playlist-button target="_blank" rel="noopener noreferrer" aria-label="Open Eurovision: Icons playlist on YouTube"}
+:::
+
+::: {.playlist-card}
+<span class="playlist-kicker">Playlist 3</span>
+
+### Bops {.playlist-title}
+
+Honestly good songs in rotation and/or incredible performances.
+
+[Watch on YouTube](https://youtube.com/playlist?list=PLfUNSAS6YLBc&si=vh2aKjWaKjnYv5ER){.playlist-button target="_blank" rel="noopener noreferrer" aria-label="Open Eurovision: Bops playlist on YouTube"}
+:::
+:::
+
+::: {.playlist-card .playlist-featured}
+<span class="playlist-kicker">Bonus watch</span>
+
+### Every Winner, 1956–2026 {.playlist-title}
+
+Explore even more Eurovision history with the official compilation of every winner.
+
+[Watch on YouTube](https://www.youtube.com/watch?v=QIN1-GTfhIQ&list=WL&index=1&pp=iAQB8AUBsAgC){.playlist-button target="_blank" rel="noopener noreferrer" aria-label="Watch Eurovision winners from 1956–2026 on YouTube"}
+:::
+
+# Eurovision Gallery
+
+You can search by year or country, select a tag to filter the gallery, or open a photo’s page. 
+
+This is by no means a complete list of every outfit ever at Eurovision, but definitely some good ones mixed in with some of my favourite artists over the years. 
 
 <div class="gallery-filters" role="group" aria-label="Filter photos by collection">
   <button type="button" class="btn btn-sm btn-outline-primary active" data-gallery-category="" aria-pressed="true">All</button>

@@ -1,9 +1,6 @@
 ---
-title: "About"
+title: "What is Eurovision and why is it amazing?"
+subtitle: "A love-letter by Dionne"
 ---
 
-About this site
-
-```{r}
-1 + 1
-```
+Eurovision is a gift that keeps on giving.
