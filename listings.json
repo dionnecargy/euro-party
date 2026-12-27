@@ -2,6 +2,7 @@
   {
     "listing": "/index.html",
     "items": [
+      "/pages/2026_lithuania.html",
       "/pages/2026_greece.html",
       "/pages/2026_finland.html",
       "/pages/2026_bulgaria.html",
@@ -37,6 +38,7 @@
       "/pages/2022_lithuania.html",
       "/pages/2022_aus.html",
       "/pages/2021_ukraine.html",
+      "/pages/2021_norway.html",
       "/pages/2021_lithuania.html",
       "/pages/2021_italy.html",
       "/pages/2020_russia.html",
@@ -82,6 +84,7 @@
       "/pages/2005_greece.html",
       "/pages/2004_ukraine.html",
       "/pages/2004_greece.html",
+      "/pages/2002_greece.html",
       "/pages/1998_israel.html",
       "/pages/1997_uk.html",
       "/pages/1987_ireland.html",
