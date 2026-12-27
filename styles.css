@@ -8,11 +8,6 @@
 .euro-result .euro-video { white-space: nowrap; }
 .euro-country { margin-top: 1.25rem; }
 .euro-country small { display: block; margin: 0; }
-@media (max-width: 430px) {
-  .euro-details { grid-template-columns: 1fr; }
-  .euro-result { align-items: flex-start; }
-}
-
 .euro-infographic,
 .euro-infographic .euro-rank,
 .euro-infographic .euro-verdict,
@@ -57,8 +52,41 @@
 }
 
 @media (max-width: 767.98px) {
+  .quarto-grid-link {
+    display: block;
+  }
+
+  .quarto-grid-item {
+    display: flex;
+    flex-direction: column;
+  }
+
   .quarto-grid-item .card-img-top {
+    position: static;
     height: 220px !important;
+    margin: 0;
+  }
+
+  .quarto-grid-item .card-img-top img {
+    display: block;
+    width: 100%;
+    height: 220px !important;
+  }
+
+  .quarto-grid-item .card-body {
+    position: static;
+    padding: 1rem;
+    color: var(--bs-body-color);
+    background: var(--bs-body-bg);
+    transform: none;
+  }
+
+  .quarto-grid-item .card-title {
+    position: static;
+    margin: 0 0 0.75rem;
+    color: var(--bs-heading-color);
+    text-shadow: none;
+    transform: none;
   }
 }
   --ink: #15120f;
@@ -261,3 +289,19 @@ body:has(.euro-infographic) .quarto-categories { display: none; }
   object-fit: contain;
 }
 .euro-visual .embla__slide { min-width: 0; }
+
+@media (max-width: 430px) {
+  .euro-infographic .euro-details {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+  }
+  .euro-infographic .euro-details .euro-artist { text-align: left; }
+  .euro-infographic .euro-details .euro-rank { grid-column: 2; grid-row: 1; }
+  .euro-infographic .euro-result {
+    grid-column: 1 / -1;
+    align-items: center;
+    justify-self: stretch;
+  }
+  .euro-infographic .euro-result .euro-video { align-self: center; }
+}
