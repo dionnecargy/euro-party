@@ -13,7 +13,7 @@ artist: "Daði og Gagnamagnið"
 song: "Think about Things"
 rank: "NONE"
 video: "https://youtu.be/1HU7ocv3S2o?si=r1jUAghr7CyfX54s"
-verdict: "This would've and should've won if Eurovision 2020 happened. I got a customised jumper from them with my face in 8-bit. The dance is great. The family vibes is great. This is totally why the Eurovision movie was based on Iceland. They performed again in 2021 with [10 Years](https://youtu.be/YSMhu-PrLME?si=tMLX6TFY0ZNUb3Z8) which came 4th."
+verdict: "This would've and should've won if Eurovision 2020 happened. I got a customised jumper from them with my face in 8-bit. The dance is great. The family vibes are great. This is totally why the Eurovision movie was based on Iceland. They performed again in 2021 with [10 Years](https://youtu.be/YSMhu-PrLME?si=tMLX6TFY0ZNUb3Z8) which came 4th."
 page-layout: full
 ---
 

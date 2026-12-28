@@ -16,5 +16,5 @@ verdict: "'I don't eat meat, I eat veggies and pussy.'"
 page-layout: full
 ---
 
-![](../images/2022_lithuania.png){fig-alt="2022 Latvia"}
+![](../images/2022_latvia.png){fig-alt="2022 Latvia"}
 
